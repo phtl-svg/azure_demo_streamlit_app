@@ -1,0 +1,11 @@
+fastapi>=0.110
+uvicorn[standard]>=0.27
+streamlit>=1.32
+requests>=2.31
+langgraph>=0.0.30
+langchain-openai>=0.1.0
+langchain-community>=0.0.1
+chromadb>=0.3.0
+python-dotenv>=1.0
+pydantic>=2.0
+pydantic-settings>=2.0
